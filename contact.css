@@ -1,0 +1,170 @@
+/* Donne de l'espace aux sections de contact et de texte pratique */
+.contact-section,
+.legal-content {
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Organise les informations de contact en deux colonnes */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Réunit les éléments textuels du bloc de contact */
+.contact-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Aligne les coordonnées utiles en colonne */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque ligne de coordonnée */
+.contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Met en forme le formulaire de contact */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+}
+
+/* Range chaque champ de formulaire de façon claire */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Met en forme les labels */
+.form-label {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Uniformise les champs de saisie */
+.form-input,
+.form-textarea {
+  width: 100%;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1em;
+  transition: border-color var(--transition-base);
+  transition: box-shadow var(--transition-base);
+}
+
+/* Garde une zone de texte plus confortable pour le message */
+.form-textarea {
+  min-height: 176px;
+  resize: vertical;
+}
+
+/* Met en forme le bouton principal du formulaire */
+.form-button {
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-family: var(--font-body);
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Donne une structure aux mentions légales */
+.legal-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Garde le texte juridique lisible */
+.legal-text {
+  max-width: 64ch;
+}
+
+/* Ajoute un retour visuel simple au survol du bouton */
+.form-button:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ajoute un retour visuel clair pendant la saisie */
+.form-input:focus,
+.form-textarea:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 var(--spacing-sm) var(--bg-card);
+  outline: none;
+}
+
+/* Anime légèrement les cartes utilitaires au survol */
+.contact-item:hover,
+.legal-section:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+/* Adapte les sections de contact au mobile */
+@media (max-width: 768px) {
+  .contact-section,
+  .legal-content {
+    padding-bottom: var(--spacing-lg);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

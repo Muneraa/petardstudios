@@ -1,0 +1,174 @@
+/* Donne de l'espace à la page projet */
+.project-page {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Organise l'image et le texte en deux colonnes égales */
+.project-layout {
+  display: flex;
+  flex-direction: row;
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Réserve une moitié de l'espace à l'image */
+.project-media {
+  flex: 1;
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+}
+
+/* Habille l'image principale du projet */
+.project-media img {
+  width: 100%;
+  border-radius: var(--radius-card);
+  border: 1px solid var(--bg-page);
+}
+
+/* Réserve une moitié de l'espace aux textes */
+.project-details {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Organise les informations rapides du projet */
+.project-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque carte méta du projet */
+.project-meta-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+}
+
+/* Affiche le repère textuel de la méta information */
+.project-meta-label {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* Met en avant les informations rapides du projet */
+.project-discipline,
+.project-year {
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 1.25em;
+  font-weight: 600;
+}
+
+/* Met en valeur le bloc d'introduction du projet */
+.project-intro-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+}
+
+/* Organise les blocs d'explication du projet */
+.project-block-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Garde une largeur de lecture stable pour le résumé */
+.project-summary,
+.project-block-text {
+  max-width: 42ch;
+}
+
+/* Structure chaque bloc complémentaire du projet */
+.project-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Met en forme le lien de retour aux projets */
+.project-link-row {
+  display: inline-flex;
+  align-self: flex-start;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--transition-base);
+  transition: color var(--transition-base);
+}
+
+/* Ajoute un retour simple au survol du lien */
+.project-link-row:hover {
+  background-color: var(--bg-card);
+  color: var(--color-accent);
+}
+
+/* Anime légèrement les blocs du projet au survol */
+.project-block:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+/* Adapte la page projet aux petits écrans */
+@media (max-width: 768px) {
+  .project-page {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+  }
+
+  .project-layout {
+    flex-direction: column;
+  }
+
+  .project-meta-grid,
+  .project-block-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portfolio éditorial pour Léonie Verne</title>
+  <desc id="desc">Interface éditoriale en colonnes avec grands titres et surfaces brun foncé pour un portfolio d'architecte.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="80" y="80" width="1040" height="740" rx="24" fill="#2A1200"/>
+  <rect x="130" y="130" width="300" height="620" rx="18" fill="#1A0A00" stroke="#FFCC00" stroke-width="8"/>
+  <rect x="470" y="130" width="600" height="180" rx="18" fill="#FF6B00"/>
+  <rect x="470" y="350" width="600" height="180" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <rect x="470" y="570" width="600" height="180" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <text x="520" y="235" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="78" font-weight="800">Léonie Verne</text>
+  <text x="160" y="250" fill="#FFD9B3" font-family="Bricolage Grotesque, sans-serif" font-size="54" font-weight="700">Portfolio</text>
+</svg>

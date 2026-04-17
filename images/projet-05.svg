@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Packaging et microsite pour Braise Atelier</title>
+  <desc id="desc">Empilement de boîtes orangées et bandeaux lumineux pour une identité de marque alimentaire.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="70" y="70" width="1060" height="760" rx="24" fill="#2A1200"/>
+  <rect x="150" y="170" width="240" height="420" rx="18" fill="#FF6B00"/>
+  <rect x="430" y="220" width="240" height="420" rx="18" fill="#FFCC00"/>
+  <rect x="710" y="170" width="240" height="420" rx="18" fill="#FF6B00"/>
+  <rect x="190" y="650" width="760" height="90" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <text x="285" y="705" fill="#FFD9B3" font-family="Bricolage Grotesque, sans-serif" font-size="68" font-weight="800">Braise Atelier</text>
+</svg>

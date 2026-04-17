@@ -1,0 +1,141 @@
+/* Donne une structure claire au pied de page */
+.site-footer {
+  padding-top: var(--spacing-xl);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border-top: 1px solid var(--bg-card);
+  background-image: linear-gradient(to top, var(--bg-card), var(--bg-page));
+}
+
+/* Organise les grands blocs du footer */
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  align-items: start;
+}
+
+/* Regroupe l'identité et le texte du footer */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Conserve une largeur agréable pour le texte du footer */
+.footer-text {
+  max-width: 40ch;
+}
+
+/* Aligne les listes de liens en colonne */
+.footer-links,
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Met en forme les liens du footer */
+.footer-links a,
+.footer-social a,
+.footer-legal {
+  color: var(--text-primary);
+  text-decoration: none;
+  width: fit-content;
+  transition: color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Habille le bloc newsletter */
+.footer-newsletter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Range le champ et le bouton de newsletter */
+.newsletter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Met en forme le champ email de la newsletter */
+.newsletter-input {
+  flex: 1;
+  min-height: 44px;
+  min-width: 220px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1em;
+}
+
+/* Met en forme le bouton de la newsletter */
+.newsletter-button {
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-card);
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  font-family: var(--font-body);
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Sépare la dernière ligne du footer */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--bg-card);
+}
+
+/* Ajoute un retour simple au survol des liens */
+.footer-links a:hover,
+.footer-social a:hover,
+.footer-legal:hover {
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ajoute un retour simple au survol du bouton newsletter */
+.newsletter-button:hover {
+  background-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+/* Adapte le footer aux petits écrans */
+@media (max-width: 768px) {
+  .site-footer {
+    padding-top: var(--spacing-lg);
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

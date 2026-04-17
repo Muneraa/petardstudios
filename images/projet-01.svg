@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Affiche graphique pour Horizon Photo</title>
+  <desc id="desc">Composition sombre avec blocs orange, lignes jaunes et titrage Horizon Photo.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="80" y="80" width="1040" height="740" rx="24" fill="#2A1200"/>
+  <rect x="120" y="120" width="420" height="240" rx="18" fill="#FF6B00"/>
+  <rect x="580" y="120" width="500" height="48" rx="12" fill="#FFCC00"/>
+  <rect x="580" y="200" width="380" height="24" rx="12" fill="#C48050"/>
+  <rect x="580" y="248" width="420" height="24" rx="12" fill="#C48050"/>
+  <rect x="580" y="296" width="320" height="24" rx="12" fill="#C48050"/>
+  <rect x="120" y="410" width="960" height="300" rx="18" fill="#1A0A00" stroke="#FFCC00" stroke-width="8"/>
+  <text x="150" y="575" fill="#FFD9B3" font-family="Bricolage Grotesque, sans-serif" font-size="96" font-weight="800">Horizon Photo</text>
+  <text x="150" y="660" fill="#FFCC00" font-family="Bricolage Grotesque, sans-serif" font-size="40" font-weight="600">Identité • Signalétique • Web</text>
+</svg>

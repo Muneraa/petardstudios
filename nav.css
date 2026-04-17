@@ -1,0 +1,240 @@
+/* Garde la navigation visible pendant le défilement */
+.site-header {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--bg-card);
+  backdrop-filter: blur(var(--spacing-sm));
+}
+
+/* Organise le contenu principal de la navigation */
+.site-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-lg);
+  background-image: linear-gradient(to right, var(--bg-page), var(--bg-card), var(--bg-page));
+}
+
+/* Présente le nom du studio comme une signature simple */
+.site-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+/* Dessine un repère visuel compact pour la marque */
+.site-brand-mark {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-sm);
+  border-radius: var(--radius-card);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  border: 1px solid var(--color-accent);
+  transition: transform var(--transition-base);
+}
+
+/* Met le nom de la marque sur deux lignes si besoin */
+.site-brand-text {
+  display: inline-block;
+}
+
+/* Regroupe les liens de navigation sur grand écran */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Met en forme chaque lien principal */
+.nav-links a {
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  text-decoration: none;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-sm);
+  border-radius: var(--radius-card);
+  transition: color var(--transition-base);
+  transition: background-color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Affiche le groupe d'actions à droite */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Met en avant le bouton d'action principal */
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 0 var(--spacing-sm) var(--bg-page);
+  transition: background-color var(--transition-base);
+  transition: color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Prépare le bouton burger pour le mobile */
+.nav-toggle {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1.25em;
+  cursor: pointer;
+  transition: border-color var(--transition-base);
+}
+
+/* Crée le panneau mobile qui apparaît sous la navigation */
+.nav-mobile-panel {
+  display: none;
+  padding-top: 0;
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  background-image: linear-gradient(to bottom, var(--bg-card), var(--bg-page));
+  border-top: 1px solid var(--text-secondary);
+}
+
+/* Affiche le panneau quand le script l'ouvre */
+.nav-mobile-panel[data-open="true"] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Range les liens mobiles en colonne */
+.nav-mobile-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Met en forme les liens du menu mobile */
+.nav-mobile-links a {
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  text-decoration: none;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-sm);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-sm);
+  border-radius: var(--radius-card);
+  transition: color var(--transition-base);
+  transition: background-color var(--transition-base);
+}
+
+/* Présente le bouton du menu mobile */
+.nav-mobile-cta {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-card);
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  font-family: var(--font-body);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Ajoute un retour visuel simple au survol */
+.site-brand:hover,
+.nav-links a:hover,
+.nav-mobile-links a:hover {
+  color: var(--color-accent);
+}
+
+/* Ajoute un fond lumineux discret aux liens au survol */
+.nav-links a:hover,
+.nav-mobile-links a:hover {
+  background-color: var(--bg-card);
+  transform: translateY(-2px);
+}
+
+/* Ajoute un retour visuel simple au survol des boutons */
+.nav-cta:hover,
+.nav-mobile-cta:hover {
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  transform: translateY(-2px);
+}
+
+/* Met en évidence le bouton burger au survol */
+.nav-toggle:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Donne du relief au bloc de marque au survol */
+.site-brand:hover .site-brand-mark {
+  transform: rotate(-6deg);
+}
+
+/* Adapte la navigation aux petits écrans */
+@media (max-width: 768px) {
+  .site-nav {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .nav-mobile-panel {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+}

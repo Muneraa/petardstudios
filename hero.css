@@ -1,0 +1,528 @@
+/* Pose l'ambiance générale sombre et lisible du site */
+body {
+  background-color: var(--bg-page);
+  background-image: radial-gradient(circle at top left, var(--bg-card), var(--bg-page) 45%), radial-gradient(circle at top right, var(--bg-card), var(--bg-page) 30%), linear-gradient(to bottom, var(--bg-page), var(--bg-card), var(--bg-page));
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: 1.6;
+}
+
+/* Harmonise la largeur de lecture de la page */
+main {
+  padding-right: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  max-width: 1440px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Définit une hiérarchie typographique simple */
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+/* Ajuste la taille du titre principal */
+h1 {
+  font-size: 2.5em;
+  line-height: 1.1;
+}
+
+/* Ajuste la taille des titres de section */
+h2 {
+  font-size: 1.75em;
+  line-height: 1.2;
+}
+
+/* Ajuste la taille des titres de cartes et sous-sections */
+h3 {
+  font-size: 1.25em;
+  line-height: 1.3;
+}
+
+/* Simplifie l'affichage des paragraphes */
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--text-secondary);
+}
+
+/* Retire les marges inutiles des images décoratives et utiles */
+figure {
+  margin: 0;
+}
+
+/* Crée la grande bannière d'accueil */
+.hero {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Organise le contenu du hero en deux colonnes */
+.hero-inner {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: center;
+}
+
+/* Cadre le texte du hero */
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Affiche une petite ligne d'introduction */
+.hero-kicker {
+  display: inline-flex;
+  align-self: flex-start;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-card);
+  color: var(--color-accent);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Habille le titre principal du hero */
+.hero-title {
+  max-width: 12ch;
+  text-wrap: balance;
+}
+
+/* Conserve une largeur de lecture confortable */
+.hero-text {
+  max-width: 56ch;
+}
+
+/* Place les deux boutons du hero côte à côte */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Affiche de petites métriques sous le hero */
+.hero-status-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque bloc de statut du hero */
+.hero-status-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-card);
+  box-shadow: 0 var(--spacing-sm) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Met en avant la valeur principale d'un statut */
+.hero-status-value {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.75em;
+  font-weight: 800;
+}
+
+/* Garde le texte secondaire lisible */
+.hero-status-label {
+  color: var(--text-secondary);
+}
+
+/* Met en forme le lien principal du hero */
+.hero-primary-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 0 var(--spacing-sm) var(--bg-page);
+  transition: background-color var(--transition-base);
+  transition: color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Met en forme le lien secondaire du hero */
+.hero-secondary-link {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-card);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 0 var(--spacing-sm) var(--bg-page);
+  transition: border-color var(--transition-base);
+  transition: color var(--transition-base);
+  transition: transform var(--transition-base);
+}
+
+/* Dessine le panneau visuel du hero */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+}
+
+/* Superpose plusieurs panneaux pour créer une lecture plus riche */
+.hero-visual-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  width: 100%;
+}
+
+/* Crée une carte de présentation visuelle simple */
+.hero-visual-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  width: 100%;
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Range les étiquettes du hero sur une ligne fluide */
+.hero-visual-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+}
+
+/* Affiche les petites étiquettes du panneau visuel */
+.hero-visual-label {
+  display: inline-flex;
+  align-self: flex-start;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  color: var(--color-accent);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Affiche de petites cartes de signal dans le hero */
+.hero-signal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque carte de signal */
+.hero-signal-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+}
+
+/* Affiche le nom du signal */
+.hero-signal-title {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Garde le texte du signal compact */
+.hero-signal-text {
+  color: var(--text-primary);
+}
+
+/* Crée une deuxième surface visuelle plus technique */
+.hero-surface {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Organise les cartes techniques du hero */
+.hero-surface-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque carte technique */
+.hero-surface-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  min-height: 160px;
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Étire certaines cartes pour varier la composition */
+.hero-surface-wide {
+  min-height: 200px;
+}
+
+/* Étire certaines cartes pour accentuer la composition */
+.hero-surface-tall {
+  min-height: 200px;
+}
+
+/* Affiche un petit label de repère */
+.hero-surface-label {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* Affiche le texte principal d'une carte technique */
+.hero-surface-strong {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.4em;
+  font-weight: 800;
+}
+
+/* Dessine une ligne simple pour la lecture visuelle */
+.hero-surface-line {
+  display: inline-flex;
+  width: 100%;
+  min-height: var(--spacing-sm);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to right, var(--color-primary), var(--color-accent), var(--bg-card));
+}
+
+/* Dessine une barre de niveau simple */
+.hero-surface-meter {
+  display: inline-flex;
+  width: 100%;
+  min-height: var(--spacing-md);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to right, var(--color-primary), var(--color-accent), var(--text-primary));
+}
+
+/* Crée un hero plus compact pour les pages internes */
+.page-hero {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-lg);
+}
+
+/* Garde une largeur de lecture agréable pour les pages internes */
+.page-hero-inner {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Organise la colonne visuelle des pages internes */
+.page-hero-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Affiche de petites cartes de repère pour les pages internes */
+.page-hero-panels {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque panneau de repère des pages internes */
+.page-hero-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  min-height: 132px;
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-sm) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Affiche un petit label de contexte dans les pages internes */
+.page-hero-panel-label {
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+/* Affiche le contenu fort de chaque panneau */
+.page-hero-panel-value {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1.25em;
+  font-weight: 800;
+}
+
+/* Présente le texte long de la section d'introduction */
+.intro {
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Organise l'introduction en deux colonnes */
+.intro-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: start;
+}
+
+/* Réunit le titre et le texte d'introduction */
+.intro-copy {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Met en avant un bloc complémentaire dans l'introduction */
+.intro-note {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+}
+
+/* Affiche un petit label de repère */
+.intro-note-label {
+  color: var(--color-accent);
+  text-transform: uppercase;
+}
+
+/* Garde le titre secondaire compact */
+.intro-note-title {
+  max-width: 16ch;
+}
+
+/* Garde le texte complémentaire confortable */
+.intro-note-text {
+  max-width: 34ch;
+}
+
+/* Cadre le titre de la section d'introduction */
+.intro-title {
+  max-width: 12ch;
+}
+
+/* Conserve une longueur de ligne stable pour le texte */
+.intro-text {
+  max-width: 60ch;
+}
+
+/* Ajoute un retour simple au survol des liens du hero */
+.hero-primary-link:hover {
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  transform: translateY(-2px);
+}
+
+/* Ajoute un retour simple au survol du lien secondaire */
+.hero-secondary-link:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Anime légèrement les cartes du hero au survol */
+.hero-status-card:hover,
+.hero-visual-card:hover,
+.hero-surface-card:hover,
+.page-hero-panel:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+/* Adapte les sections de tête au mobile */
+@media (max-width: 768px) {
+  main {
+    padding-right: var(--spacing-md);
+    padding-left: var(--spacing-md);
+  }
+
+  .hero-inner,
+  .page-hero-inner,
+  .intro-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-status-grid,
+  .hero-signal-grid,
+  .hero-surface-row,
+  .page-hero-panels {
+    grid-template-columns: 1fr;
+  }
+
+  .hero,
+  .page-hero,
+  .intro {
+    padding-top: var(--spacing-lg);
+    padding-bottom: var(--spacing-lg);
+  }
+}

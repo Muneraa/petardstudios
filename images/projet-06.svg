@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Campagne visuelle pour Nocturne FM</title>
+  <desc id="desc">Affichage rythmé avec bandes orange et jaunes pour annoncer une saison musicale.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="90" y="90" width="1020" height="720" rx="24" fill="#2A1200"/>
+  <rect x="150" y="150" width="900" height="120" rx="18" fill="#FFCC00"/>
+  <rect x="150" y="320" width="900" height="120" rx="18" fill="#FF6B00"/>
+  <rect x="150" y="490" width="900" height="120" rx="18" fill="#FFCC00"/>
+  <rect x="150" y="660" width="900" height="60" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <text x="260" y="240" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="76" font-weight="800">NOCTURNE FM</text>
+  <text x="420" y="405" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="56" font-weight="700">SAISON VISUELLE</text>
+</svg>

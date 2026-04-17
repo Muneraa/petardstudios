@@ -1,0 +1,24 @@
+:root {
+  /* Couleurs */
+  --color-primary: #FF6B00;
+  --color-accent: #FFCC00;
+  --bg-page: #1A0A00;
+  --bg-card: #2A1200;
+  --text-primary: #FFD9B3;
+  --text-secondary: #C48050;
+
+  /* Typographie */
+  --font-heading: 'Bricolage Grotesque', serif;
+  --font-body: 'Bricolage Grotesque', sans-serif;
+  --font-size-base: 16px;
+
+  /* Espacements */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --spacing-xl: 64px;
+
+  /* Divers */
+  --radius-card: 8px;
+  --transition-base: 0.2s ease;
+}

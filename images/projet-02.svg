@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Lookbook numérique pour Atlas Textile</title>
+  <desc id="desc">Mise en page éditoriale avec trames orangées et titres larges pour une marque textile.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="70" y="70" width="1060" height="760" rx="24" fill="#2A1200"/>
+  <rect x="110" y="110" width="280" height="680" rx="18" fill="#FFCC00"/>
+  <rect x="430" y="110" width="660" height="120" rx="18" fill="#FF6B00"/>
+  <rect x="430" y="280" width="300" height="440" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <rect x="790" y="280" width="300" height="200" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <rect x="790" y="520" width="300" height="200" rx="18" fill="#1A0A00" stroke="#C48050" stroke-width="8"/>
+  <text x="150" y="250" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="76" font-weight="800">Atlas</text>
+  <text x="150" y="330" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="76" font-weight="800">Textile</text>
+  <text x="460" y="190" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="72" font-weight="800">Collection 2026</text>
+</svg>

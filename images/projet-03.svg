@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Parcours d'exposition pour Lumen Art</title>
+  <desc id="desc">Schéma d'exposition avec panneaux sombres, repères lumineux et titre central Lumen Art.</desc>
+  <rect width="1200" height="900" fill="#1A0A00"/>
+  <rect x="90" y="90" width="1020" height="720" rx="24" fill="#2A1200"/>
+  <rect x="150" y="170" width="220" height="500" rx="18" fill="#1A0A00" stroke="#FF6B00" stroke-width="8"/>
+  <rect x="420" y="170" width="360" height="500" rx="18" fill="#FF6B00"/>
+  <rect x="830" y="170" width="220" height="500" rx="18" fill="#1A0A00" stroke="#FFCC00" stroke-width="8"/>
+  <rect x="150" y="710" width="900" height="36" rx="12" fill="#C48050"/>
+  <text x="470" y="410" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="82" font-weight="800">Lumen Art</text>
+  <text x="490" y="500" fill="#1A0A00" font-family="Bricolage Grotesque, sans-serif" font-size="40" font-weight="600">Parcours interactif</text>
+</svg>

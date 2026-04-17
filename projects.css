@@ -1,0 +1,354 @@
+/* Donne un rythme vertical cohérent aux sections éditoriales */
+.services,
+.partners,
+.metrics,
+.cta-banner,
+.featured,
+.studio-values,
+.process,
+.gallery {
+  padding-bottom: var(--spacing-xl);
+}
+
+/* Réunit les titres et les textes de section */
+.section-heading {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-md);
+  border-left: 1px solid var(--color-primary);
+}
+
+/* Limite la largeur des titres de section */
+.section-title {
+  max-width: 14ch;
+}
+
+/* Garde une largeur de lecture confortable pour l'introduction des sections */
+.section-text {
+  max-width: 56ch;
+}
+
+/* Affiche les cartes de services sur une grille lisible */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Habille chaque carte de service */
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Présente une petite étiquette de repérage sur les services */
+.service-tag {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Conserve le texte descriptif des services sur quelques lignes */
+.service-description {
+  max-width: 34ch;
+}
+
+/* Présente les partenaires comme une bande souple et premium */
+.partners-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+/* Habille chaque partenaire comme un label technique */
+.partner-pill {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 52px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to right, var(--bg-card), var(--bg-page));
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Affiche les chiffres clés sur une grille régulière */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Habille chaque bloc de chiffre clé */
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Aligne le chiffre et son repère sur la même ligne */
+.metric-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Donne de la présence au chiffre principal */
+.metric-value {
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 2.5em;
+  font-weight: 800;
+}
+
+/* Affiche un petit repère de contexte pour la métrique */
+.metric-note {
+  display: inline-flex;
+  align-self: flex-start;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  color: var(--color-accent);
+}
+
+/* Affiche le libellé du chiffre */
+.metric-label {
+  color: var(--text-secondary);
+}
+
+/* Met en avant un appel à l'action intermédiaire */
+.cta-banner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to right, var(--bg-card), var(--bg-page), var(--bg-card));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+}
+
+/* Limite la largeur du titre du bandeau */
+.cta-title {
+  max-width: 18ch;
+}
+
+/* Limite la largeur du texte du bandeau */
+.cta-text {
+  max-width: 48ch;
+}
+
+/* Met en forme le lien principal du bandeau */
+.cta-link {
+  display: inline-flex;
+  align-self: flex-start;
+  justify-content: center;
+  align-items: center;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-card);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--transition-base);
+}
+
+/* Présente les projets sur une grille régulière */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+  align-items: stretch;
+}
+
+/* Habille chaque carte projet */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-md);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Arrondit l'image du projet pour garder une présentation douce */
+.project-image {
+  border-radius: var(--radius-card);
+  border: 1px solid var(--bg-page);
+  box-shadow: 0 var(--spacing-sm) var(--spacing-md) var(--bg-page);
+}
+
+/* Organise le contenu textuel d'une carte projet */
+.project-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+/* Affiche les informations courtes avant le titre */
+.project-meta {
+  color: var(--color-accent);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Limite la largeur du titre projet */
+.project-title {
+  max-width: 16ch;
+}
+
+/* Conserve un texte descriptif lisible sous le titre */
+.project-description {
+  max-width: 34ch;
+}
+
+/* Met en forme le lien de lecture vers un projet */
+.project-link {
+  display: inline-flex;
+  align-self: flex-start;
+  min-height: 44px;
+  padding-top: var(--spacing-sm);
+  padding-right: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  padding-left: var(--spacing-md);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--transition-base);
+  transition: color var(--transition-base);
+}
+
+/* Présente les valeurs du studio */
+.values-grid,
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Habille chaque carte de valeur ou d'étape */
+.value-card,
+.process-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+  padding-top: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+  padding-bottom: var(--spacing-lg);
+  padding-left: var(--spacing-lg);
+  border: 1px solid var(--text-secondary);
+  border-radius: var(--radius-card);
+  background-image: linear-gradient(to bottom right, var(--bg-card), var(--bg-page));
+  box-shadow: 0 var(--spacing-md) var(--spacing-lg) var(--bg-card);
+  transition: transform var(--transition-base);
+  transition: border-color var(--transition-base);
+}
+
+/* Ajoute un retour visuel simple au survol des liens */
+.cta-link:hover {
+  background-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Ajoute un retour visuel simple au survol des liens projet */
+.project-link:hover {
+  background-color: var(--bg-card);
+  color: var(--color-accent);
+}
+
+/* Anime légèrement les cartes de contenu au survol */
+.service-card:hover,
+.partner-pill:hover,
+.metric-card:hover,
+.project-card:hover,
+.value-card:hover,
+.process-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-4px);
+}
+
+/* Adapte les grilles de contenu au mobile */
+@media (max-width: 768px) {
+  .services,
+  .partners,
+  .metrics,
+  .cta-banner,
+  .featured,
+  .studio-values,
+  .process,
+  .gallery {
+    padding-bottom: var(--spacing-lg);
+  }
+
+  .services-grid,
+  .metrics-grid,
+  .projects-grid,
+  .values-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .partners-strip {
+    flex-direction: column;
+  }
+}
